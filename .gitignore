@@ -1,0 +1,23 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Generated outputs and market data (not redistributed)
+research_output/
+data/
+*.csv
+*.parquet
+*.zip
+
+# Large reports go to GitHub Releases
+research_report.html
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
