@@ -1,0 +1,8 @@
+yfinance
+numpy
+pandas>=1.5
+scipy
+statsmodels
+matplotlib
+pillow
+jupyter
